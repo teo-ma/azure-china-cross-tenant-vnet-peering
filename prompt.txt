@@ -1,0 +1,20 @@
+我要测试一下Azure China 21V垮租户的vnet peering，两个租户信息如下：
+
+Azure租户A ：
+Azure 订阅 ：af1c9543-5759-41cb-9291-cb91be45ea0e
+登录用户：  admin@tengma.partner.onmschina.cn 
+resource group：rg-avd-haier-20260312
+vnet：vnet-avd-haier
+
+Azure租户B 
+Azure 订阅 ： 0f2ef8cd-e7ce-404d-843a-a0c1a4d83e06
+登录用户：   teo@yutedemo.partner.onmschina.cn  
+
+
+在租户B的azure订阅下创建一个resource group和vnet，以及一个用于测试跨租户vnet peering的linux vm，与将租户A的azure订阅下的资源组的vnet：vnet-avd-haier做vnet peering，在租户A的vnet下也创建一个linux vm并验证测试结果。
+
+我已经在Azure terminal 通过AZ login 登录了Azure租户A的订阅。需要登录租户B环境时，使用上面的用户名和密码登录。
+
+请帮我创建这个环境，并验证vnet peering的结果。
+
+
